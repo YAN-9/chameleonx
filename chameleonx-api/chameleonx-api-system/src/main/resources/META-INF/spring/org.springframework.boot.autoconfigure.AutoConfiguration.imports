@@ -1,0 +1,3 @@
+com.huike.system.api.factory.RemoteUserFallbackFactory
+com.huike.system.api.factory.RemoteLogFallbackFactory
+com.huike.system.api.factory.RemoteFileFallbackFactory

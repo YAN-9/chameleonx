@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://maven.apache.org/POM/4.0.0"
+         xsi:schemaLocation="http://maven.apache.org/POM/4.0.0 http://maven.apache.org/xsd/maven-4.0.0.xsd">
+    <parent>
+        <groupId>com.huike</groupId>
+        <artifactId>chameleonx</artifactId>
+        <version>3.6.6</version>
+    </parent>
+    <modelVersion>4.0.0</modelVersion>
+
+    <modules>
+        <module>chameleonx-common-log</module>
+        <module>chameleonx-common-core</module>
+        <module>chameleonx-common-redis</module>
+        <module>chameleonx-common-seata</module>
+        <module>chameleonx-common-swagger</module>
+        <module>chameleonx-common-security</module>
+        <module>chameleonx-common-sensitive</module>
+        <module>chameleonx-common-datascope</module>
+        <module>chameleonx-common-datasource</module>
+    </modules>
+
+    <artifactId>chameleonx-common</artifactId>
+    <packaging>pom</packaging>
+
+    <description>
+        chameleonx-common通用模块
+    </description>
+
+</project>

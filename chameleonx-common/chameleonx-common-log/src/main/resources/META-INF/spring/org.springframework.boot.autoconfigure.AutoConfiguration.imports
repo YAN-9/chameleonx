@@ -1,0 +1,2 @@
+com.huike.common.log.service.AsyncLogService
+com.huike.common.log.aspect.LogAspect
